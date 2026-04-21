@@ -1,0 +1,5 @@
+@import url('simplelightbox/dist/simple-lightbox.min.css');
+
+.sl-overlay {
+  background-color: red;
+}
